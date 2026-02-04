@@ -1,0 +1,11 @@
+{
+  "total_return": -0.0037593176235455328,
+  "annualized_return": -0.0012129890627760043,
+  "annualized_volatility": 0.005085609345251228,
+  "sharpe_ratio": -4.171179424661075,
+  "max_drawdown": -0.010970942789861434,
+  "win_rate": 0.06530089628681178,
+  "profit_factor": 0.9009113927516302,
+  "sortino_ratio": -2.36866355550239,
+  "calmar_ratio": -0.11056379438027537
+}

@@ -1,0 +1,8 @@
+Flask
+pandas
+numpy
+matplotlib
+TA-Lib
+tushare
+requests
+websocket-client
